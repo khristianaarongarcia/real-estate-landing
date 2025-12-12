@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Properties | Luxury Real Estate</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">PP</span>
+                Prestige Properties
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#agents">Agents</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="tel:+15551234567" class="nav-phone">
+                    <i class="fas fa-phone"></i>
+                    +1 (555) 123-4567
+                </a>
+                <a href="#contact" class="btn btn-primary">Get Consultation</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920" alt="Luxury Home">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tag">Welcome to Prestige Properties</span>
+                <h1>Find Your Dream <span>Luxury Home</span></h1>
+                <p>Discover exceptional properties in the most desirable locations. Your perfect home awaits.</p>
+            </div>
+            <div class="search-box">
+                <div class="search-tabs">
+                    <button class="search-tab active">Buy</button>
+                    <button class="search-tab">Rent</button>
+                    <button class="search-tab">Sell</button>
+                </div>
+                <form class="search-form">
+                    <div class="search-field">
+                        <label>Location</label>
+                        <div class="input-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" placeholder="Enter city, zip or address">
+                        </div>
+                    </div>
+                    <div class="search-field">
+                        <label>Property Type</label>
+                        <select>
+                            <option>All Types</option>
+                            <option>House</option>
+                            <option>Apartment</option>
+                            <option>Condo</option>
+                            <option>Villa</option>
+                            <option>Penthouse</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label>Price Range</label>
+                        <select>
+                            <option>Any Price</option>
+                            <option>$100K - $500K</option>
+                            <option>$500K - $1M</option>
+                            <option>$1M - $5M</option>
+                            <option>$5M+</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-search">
+                        <i class="fas fa-search"></i>
+                        Search
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number">2,500+</span>
+                <span class="stat-label">Properties Listed</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">1,200+</span>
+                <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">$3B+</span>
+                <span class="stat-label">Properties Sold</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Find Your Home</h3>
+                    <p>Browse through thousands of listings to find your perfect match.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Expert Agents</h3>
+                    <p>Work with experienced professionals who know the market.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Easy Process</h3>
+                    <p>Streamlined buying and selling process from start to finish.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Trusted Service</h3>
+                    <p>Transparent dealings with your best interests at heart.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Listings</span>
+                <h2>Featured Properties</h2>
+                <p>Explore our handpicked selection of luxury properties</p>
+            </div>
+            <div class="property-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="house">Houses</button>
+                <button class="filter-btn" data-filter="apartment">Apartments</button>
+                <button class="filter-btn" data-filter="villa">Villas</button>
+                <button class="filter-btn" data-filter="condo">Condos</button>
+            </div>
+            <div class="properties-grid">
+                <div class="property-card" data-type="villa">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800" alt="Modern Villa">
+                        <span class="property-badge featured">Featured</span>
+                        <span class="property-type">Villa</span>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-exchange-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">
+                            <span class="price">$2,850,000</span>
+                        </div>
+                        <h3>Modern Luxury Villa</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Beverly Hills, CA
+                        </p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 4,500 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-mini">
+                                <img src="https://i.pravatar.cc/40?img=60" alt="Agent">
+                                <span>Sarah Mitchell</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-type="apartment">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800" alt="Penthouse">
+                        <span class="property-badge new">New</span>
+                        <span class="property-type">Apartment</span>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-exchange-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">
+                            <span class="price">$1,250,000</span>
+                        </div>
+                        <h3>Skyline Penthouse</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Manhattan, NY
+                        </p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 2,200 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-mini">
+                                <img src="https://i.pravatar.cc/40?img=68" alt="Agent">
+                                <span>Michael Chen</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-type="house">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="Family Home">
+                        <span class="property-type">House</span>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-exchange-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">
+                            <span class="price">$875,000</span>
+                        </div>
+                        <h3>Contemporary Family Home</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Austin, TX
+                        </p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 3,100 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-mini">
+                                <img src="https://i.pravatar.cc/40?img=44" alt="Agent">
+                                <span>Emma Wilson</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-type="condo">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Beachfront Condo">
+                        <span class="property-badge hot">Hot</span>
+                        <span class="property-type">Condo</span>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-exchange-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">
+                            <span class="price">$650,000</span>
+                        </div>
+                        <h3>Beachfront Condo</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Miami Beach, FL
+                        </p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1,400 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-mini">
+                                <img src="https://i.pravatar.cc/40?img=33" alt="Agent">
+                                <span>James Rodriguez</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-type="villa">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800" alt="Estate Villa">
+                        <span class="property-badge featured">Featured</span>
+                        <span class="property-type">Villa</span>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-exchange-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">
+                            <span class="price">$5,200,000</span>
+                        </div>
+                        <h3>Mediterranean Estate</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Malibu, CA
+                        </p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 7 Beds</span>
+                            <span><i class="fas fa-bath"></i> 6 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 8,200 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-mini">
+                                <img src="https://i.pravatar.cc/40?img=60" alt="Agent">
+                                <span>Sarah Mitchell</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-type="house">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=800" alt="Modern House">
+                        <span class="property-type">House</span>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-exchange-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">
+                            <span class="price">$1,100,000</span>
+                        </div>
+                        <h3>Modern Architect Home</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Seattle, WA
+                        </p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 3,400 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-mini">
+                                <img src="https://i.pravatar.cc/40?img=68" alt="Agent">
+                                <span>Michael Chen</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="#" class="btn btn-primary">View All Properties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="image-grid">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600" alt="Office" class="img-1">
+                        <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=400" alt="Team" class="img-2">
+                    </div>
+                    <div class="experience-box">
+                        <span class="exp-number">15+</span>
+                        <span class="exp-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2>Your Trusted Partner in Luxury Real Estate</h2>
+                    <p>For over 15 years, Prestige Properties has been the leading luxury real estate agency, helping clients find their dream homes and achieve exceptional returns on their investments.</p>
+                    <p>Our team of dedicated professionals combines deep market knowledge with personalized service to deliver outstanding results. We understand that buying or selling a home is one of life's most significant decisions, and we're here to guide you every step of the way.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Exclusive Listings</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Negotiations</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Global Network</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Personalized Service</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agents Section -->
+    <section id="agents" class="agents">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Team</span>
+                <h2>Meet Our Expert Agents</h2>
+                <p>Work with the best real estate professionals in the industry</p>
+            </div>
+            <div class="agents-grid">
+                <div class="agent-card">
+                    <div class="agent-image">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400" alt="Sarah Mitchell">
+                        <div class="agent-overlay">
+                            <div class="agent-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Sarah Mitchell</h3>
+                        <span class="agent-title">Senior Agent</span>
+                        <div class="agent-stats">
+                            <div class="agent-stat">
+                                <span class="stat-value">$150M+</span>
+                                <span class="stat-label">Sales</span>
+                            </div>
+                            <div class="agent-stat">
+                                <span class="stat-value">120+</span>
+                                <span class="stat-label">Properties</span>
+                            </div>
+                        </div>
+                        <a href="tel:+15551234567" class="agent-contact">
+                            <i class="fas fa-phone"></i> Contact Agent
+                        </a>
+                    </div>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400" alt="Michael Chen">
+                        <div class="agent-overlay">
+                            <div class="agent-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Michael Chen</h3>
+                        <span class="agent-title">Luxury Specialist</span>
+                        <div class="agent-stats">
+                            <div class="agent-stat">
+                                <span class="stat-value">$200M+</span>
+                                <span class="stat-label">Sales</span>
+                            </div>
+                            <div class="agent-stat">
+                                <span class="stat-value">85+</span>
+                                <span class="stat-label">Properties</span>
+                            </div>
+                        </div>
+                        <a href="tel:+15551234567" class="agent-contact">
+                            <i class="fas fa-phone"></i> Contact Agent
+                        </a>
+                    </div>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-image">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400" alt="Emma Wilson">
+                        <div class="agent-overlay">
+                            <div class="agent-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Emma Wilson</h3>
+                        <span class="agent-title">Investment Advisor</span>
+                        <div class="agent-stats">
+                            <div class="agent-stat">
+                                <span class="stat-value">$180M+</span>
+                                <span class="stat-label">Sales</span>
+                            </div>
+                            <div class="agent-stat">
+                                <span class="stat-value">95+</span>
+                                <span class="stat-label">Properties</span>
+                            </div>
+                        </div>
+                        <a href="tel:+15551234567" class="agent-contact">
+                            <i class="fas fa-phone"></i> Contact Agent
+                        </a>
+                    </div>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="James Rodriguez">
+                        <div class="agent-overlay">
+                            <div class="agent-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="agent-info">
+                        <h3>James Rodriguez</h3>
+                        <span class="agent-title">Waterfront Expert</span>
+                        <div class="agent-stats">
+                            <div class="agent-stat">
+                                <span class="stat-value">$120M+</span>
+                                <span class="stat-label">Sales</span>
+                            </div>
+                            <div class="agent-stat">
+                                <span class="stat-value">70+</span>
+                                <span class="stat-label">Properties</span>
+                            </div>
+                        </div>
+                        <a href="tel:+15551234567" class="agent-contact">
+                            <i class="fas fa-phone"></i> Contact Agent
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Prestige Properties made our home buying experience seamless. Sarah found us the perfect home within our budget and handled everything professionally. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=35" alt="Robert & Lisa K.">
+                        <div class="author-info">
+                            <h4>Robert & Lisa Kim</h4>
+                            <span>Bought in Beverly Hills</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Working with Michael was an absolute pleasure. His knowledge of the luxury market is unmatched. He sold our property above asking price in just two weeks!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=41" alt="Amanda S.">
+                        <div class="author-info">
+                            <h4>Amanda Stevens</h4>
+                            <span>Sold in Malibu</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"As first-time buyers, we were nervous about the process. Emma guided us with patience and expertise. We couldn't be happier with our new home!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=57" alt="David & Maria T.">
+                        <div class="author-info">
+                            <h4>David & Maria Torres</h4>
+                            <span>Bought in Austin</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2>Ready to Find Your Dream Home?</h2>
+                    <p>Let our experts guide you through the process. Schedule a free consultation today.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-white">Schedule Consultation</a>
+                    <a href="tel:+15551234567" class="btn btn-outline-white">
+                        <i class="fas fa-phone"></i> +1 (555) 123-4567
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Contact Us</span>
+                    <h2>Get in Touch</h2>
+                    <p>Have questions about buying or selling? Our team is here to help you with all your real estate needs.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Visit Us</h4>
+                                <p>8950 Wilshire Boulevard<br>Beverly Hills, CA 90211</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Call Us</h4>
+                                <p>+1 (555) 123-4567<br>Mon-Fri 9AM-6PM</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email Us</h4>
+                                <p>info@prestigeproperties.com<br>Response within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone</label>
+                                <input type="tel">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>I'm Interested In</label>
+                            <select>
+                                <option>Buying a Property</option>
+                                <option>Selling a Property</option>
+                                <option>Renting a Property</option>
+                                <option>Property Investment</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">PP</span>
+                        Prestige Properties
+                    </a>
+                    <p>Your trusted partner in finding the perfect luxury property. Excellence in real estate since 2009.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#agents">Our Agents</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Property Types</h4>
+                    <ul>
+                        <li><a href="#">Houses</a></li>
+                        <li><a href="#">Apartments</a></li>
+                        <li><a href="#">Condos</a></li>
+                        <li><a href="#">Villas</a></li>
+                        <li><a href="#">Commercial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive the latest listings and market updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Prestige Properties. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Fair Housing</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
